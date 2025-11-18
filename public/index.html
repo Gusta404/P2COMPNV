@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cadastro de Aluno</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Cadastro de Aluno</h2>
+
+      <form id="formCadastro">
+        <label>Nome Completo:</label>
+        <input type="text" id="nome_completo" required />
+
+        <label>Usuário de Acesso:</label>
+        <input type="text" id="usuario_acesso" required />
+
+        <label>E-mail:</label>
+        <input type="email" id="email_aluno" required />
+
+        <label>Senha:</label>
+        <input type="password" id="senha" required />
+
+        <label>Observação:</label>
+        <textarea id="observacao"></textarea>
+
+        <button type="submit">Cadastrar</button>
+      </form>
+
+      <p id="mensagem"></p>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
